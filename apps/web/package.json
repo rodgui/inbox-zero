@@ -26,7 +26,7 @@
     "@ai-sdk/provider": "2.0.0",
     "@ai-sdk/react": "2.0.106",
     "@asteasolutions/zod-to-openapi": "8.1.0",
-    "@better-auth/sso": "1.3.28",
+    "@better-auth/sso": "1.6.11",
     "@date-fns/tz": "1.4.1",
     "@dub/analytics": "0.0.32",
     "@formkit/auto-animate": "0.9.0",
